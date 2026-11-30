@@ -11,6 +11,7 @@ django-filter = "*"
 drf-nested-routers = "*"
 black = "*"
 dj-database-url = "*"
+psycopg = "*"
 
 [dev-packages]
 

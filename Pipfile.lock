@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "c4c92ec7f5d6addbac043b67cf0b9af076cd2439cfa28903be2e2c829c1fbc7b"
+            "sha256": "965b75055dac6abb481532ff902656cfa802a833aff359386aaa4cba804e920a"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -232,6 +232,15 @@
             ],
             "markers": "python_version >= '3.11'",
             "version": "==4.14.9"
+        },
+        "psycopg": {
+            "hashes": [
+                "sha256:87c1d85c3e0e88e811d3c0b3808f947bd967c6faf34af6cd86fd021f77793d6c",
+                "sha256:d2d7d04a1ce6dab4f5b27316bea3b52585cafa2f2d631e5b09dd69823f5c26f6"
+            ],
+            "index": "pypi",
+            "markers": "python_version >= '3.10'",
+            "version": "==3.3.9"
         },
         "pytokens": {
             "hashes": [
