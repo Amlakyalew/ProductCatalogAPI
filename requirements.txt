@@ -8,3 +8,4 @@ djangorestframework==3.18.3;
 psycopg
 django-filter
 drf-nested-routers
+whitenoise

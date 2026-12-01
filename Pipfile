@@ -12,6 +12,7 @@ drf-nested-routers = "*"
 black = "*"
 dj-database-url = "*"
 psycopg = "*"
+whitenoise = "*"
 
 [dev-packages]
 
