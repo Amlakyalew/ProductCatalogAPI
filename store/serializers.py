@@ -6,7 +6,7 @@ from .models import Category, Product, ProductImage
 class CategorySerializer(serializers.ModelSerializer):
     class Meta:
         model = Category
-        fields = ["id", "name", "slug", "description", "created_at"]
+        fields = ["id", "name", "slug", "description", "created_at", "products"]
 
 
 class ProductImageSerializer(serializers.ModelSerializer):
