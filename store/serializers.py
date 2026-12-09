@@ -4,7 +4,7 @@ from .models import Category, Product, ProductImage
 
 
 class CategorySerializer(serializers.ModelSerializer):
-    products = serializers.StringRelatedField()
+    products = serializers.StringRelatedField(many=True)
     class Meta:
         model = Category
         fields = ["id", "name", "slug", "description", "created_at", "products"]
