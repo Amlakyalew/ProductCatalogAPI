@@ -7,7 +7,12 @@ from rest_framework.decorators import action
 from rest_framework.response import Response
 from rest_framework import viewsets
 from .models import Category, Product, ProductImage
-from .serializers import CategorySerializer, ProductSerializer, ProductImageSerializer
+from .serializers import (
+    SimpleCategorySerializer,
+    CategorySerializer,
+    ProductSerializer,
+    ProductImageSerializer,
+)
 from .paginations import ObjectsListPagination
 
 
@@ -16,6 +21,11 @@ class CategoryViewset(viewsets.ModelViewSet):
         if self.request.method in SAFE_METHODS:
             return [AllowAny()]
         return [IsAuthenticated()]
+
+    def get_serializer_class(self):
+        if self.request.method == "POST":
+            return SimpleCategorySerializer
+        return CategorySerializer
 
     queryset = Category.objects.all()
     serializer_class = CategorySerializer
